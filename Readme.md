@@ -63,3 +63,12 @@ Functions -> Definition -> Why use functions? -> Parts of a function : function 
 functions in TS -> Parameter type annotation
 
 optional params --> use ?
+
+
+Objects --> Data structure that holds data in key-value pair(properties) format --> Mutable, --> The key is used to access the value --> The key must be unique --> The keys are usually strings --> The values can be of any data type
+
+object type annotations object parameters and objects return types
+
+type aliases & interfaces -> they allow us to define reusable structures for our data -> Type aliases : use type keyword optional and readonly properties optional -> not mandated to pass obect properties readonly -> property cannot be reassigned once object has been created intersection types : combining two or more types into a single type - uses &
+
+let person = { name : "Jane", 'my age' : 30 }
